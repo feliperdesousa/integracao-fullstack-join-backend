@@ -1,0 +1,11 @@
+###
+
+GET http://localhost:3000/facil
+
+###
+
+GET http://localhost:3000/medio
+
+###
+
+GET http://localhost:3000/dificil
